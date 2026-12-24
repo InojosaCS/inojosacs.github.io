@@ -2,39 +2,28 @@
 @tailwind components;
 @tailwind utilities;
 
-@font-face {
-  font-family: 'Mona Sans';
-  src: url('/fonts/Mona-Sans.woff2') format('woff2 supports variations'),
-    url('/fonts/Mona-Sans.woff2') format('woff2-variations');
-  font-weight: 200 900;
-  font-stretch: 75% 125%;
-}
+@font-face{font-family:NTR;src:url('/NTR.ttf') format('truetype');font-display:swap}
+body .font-sans{font-family:NTR,sans-serif;font-size:20px;line-height:1.35}
+header nav{font-size:19px}
+header .text-xl{font-size:25px}
+main h1.text-white{font-size:clamp(44px,6.5vw,80px);line-height:1.06}
+main h2.text-white{font-size:36px;line-height:1.2}
+main h3.text-white{font-size:26px;line-height:1.2}
+main .text-lg{font-size:22px;line-height:1.4}
+main .text-sm:not(.font-mono),footer.text-sm{font-size:18px;line-height:1.35}
+main .text-xs{font-size:16px;line-height:1.3}
+html {scroll-behavior:smooth}
+.terminal-container>div:first-child>div {background:#666}
+.terminal-container .transition-opacity {color:var(--ink)}
 
-:root {
-  --background: #0f172a;
-  --foreground: #e2e8f0;
-  --primary: #3b82f6;
-  --primary-foreground: #ffffff;
-  --secondary: #1e293b;
-  --secondary-foreground: #e2e8f0;
-  --muted: #334155;
-  --muted-foreground: #94a3b8;
-  --accent: #10b981;
-  --accent-foreground: #ffffff;
-  --border: #1e293b;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  background-color: var(--background);
-  color: var(--foreground);
-  font-family: 'Mona Sans', sans-serif;
-}
-
-::selection {
-  background-color: rgba(59, 130, 246, 0.3);
-  color: var(--foreground);
-}
+:root{--bg:#0B0F10;--panel:#131A1C;--ink:#E6F1EF;--accent:#5EEAD4;--soft:color-mix(in srgb,var(--ink) 74%,var(--bg));--line:color-mix(in srgb,var(--ink) 17%,var(--panel))}
+body,body>div.min-h-screen,footer.bg-black,.bg-black{background:var(--bg);color:var(--ink)}
+header.fixed{background:color-mix(in srgb,var(--bg) 92%,transparent);border-color:var(--line)}
+.text-white,[class~="text-[#ededed]"]{color:var(--ink)}
+[class~="text-[#b4b4b4]"],footer.bg-black{color:var(--soft)}
+#experience .grid>div,#projects .shadow-xl,.terminal-container{background:var(--panel);border-color:var(--line)}
+[class~="bg-[#333]"]{background:var(--line)}
+#experience .grid>div>div:first-child,#projects .shadow-xl>p:first-child,[class~="text-[#52a8ff]"],.terminal-container .font-mono span:first-child,.terminal-container .font-mono>div>span:first-child,.terminal-container .transition-opacity,a:hover,header a:hover div{color:var(--accent)}
+main section:first-child a{background:var(--accent);color:var(--bg);border-color:var(--accent)}
+main section:first-child a:hover{background:var(--accent);border-color:var(--accent);filter:brightness(1.12)}
+::selection{background:var(--accent);color:var(--bg)}

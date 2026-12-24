@@ -4,7 +4,7 @@ export function SocialIcon({ href, icon }: { href: string; icon: React.ReactNode
             href={href}
             target="_blank"
             rel="noopener noreferrer"
-            className="text-slate-400 hover:text-[#0bc] transition-colors duration-300"
+            className="text-[#b4b4b4] hover:text-[#52a8ff] transition-colors duration-300"
         >
             {icon}
         </a>

@@ -1,13 +1,10 @@
 import type React from "react"
 import "./globals.css"
 import type { Metadata } from "next"
-import { Inter } from "next/font/google"
-
-const inter = Inter({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
     title: "Cristian Inojosa",
-    description: "A personal website for a software developer",
+    description: "Cristian Inojosa, a Venezuelan software engineer at Milu Health based in Spain. Projects, experience and competitive programming.",
 }
 
 export default function RootLayout({
@@ -20,7 +17,7 @@ export default function RootLayout({
             <head>
                 <link rel="icon" href='assets/images/image.png' />
             </head>
-            <body className={inter.className}>{children}</body>
+            <body>{children}</body>
         </html>
     )
 }
