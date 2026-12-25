@@ -108,14 +108,18 @@ export default function Home() {
                     <div className="grid md:grid-cols-3 gap-10">
                         <div className="md:col-span-2">
                             <p className="text-[#b4b4b4] mb-4">
-                                At Universidad Simón Bolívar, my teammates and I qualified for the ICPC Latin America Championship as Venezuela’s top team. I also taught pre-university students in Venezuela how to tackle programming problems and wrote challenges for the Venezuelan informatics olympiad.
+                                Hello! I&apos;m Cristian, a passionate software engineer with a strong background in full stack
+                                development and cloud technologies. My journey in tech began with a fascination for creating efficient
+                                and scalable solutions, which led me to pursue a career in software engineering.
                             </p>
                             <p className="text-[#b4b4b4] mb-4">
-                                Before joining Milu Health, I built services with Node.js and PostgreSQL and interfaces with React and Vue at Pearl AI. At Mahisoft, I worked on tools for hiring and performance reviews.
+                                I&apos;ve had the opportunity to work on
+                                diverse projects that have honed my skills in both front-end and back-end development. My focus is on
+                                delivering high-quality, user-centric applications that solve real-world problems.
                             </p>
-                            <p className="text-[#b4b4b4] mb-8">Tools I use</p>
+                            <p className="text-[#b4b4b4] mb-8">Here are a few technologies I&apos;ve been working with recently:</p>
                             <ul className="grid grid-cols-2 gap-2 text-sm">
-                                {["JavaScript", "TypeScript", "React", "Node.js", "Python", "Django", "PostgreSQL", "AWS", "Vue.js"].map((tech) => (
+                                {["JavaScript", "TypeScript", "React", "Node.js", "Python", "Django", "Postgres", "AWS"].map((tech) => (
                                     <li key={tech} className="flex items-center">
                                         <ChevronRight className="text-[#52a8ff] mr-2" size={16} />
                                         <span>{tech}</span>
