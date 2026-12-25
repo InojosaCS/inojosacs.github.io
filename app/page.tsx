@@ -180,6 +180,15 @@ export default function Home() {
 
 const projects: Project[] = [
     {
+        title: "Wayana",
+        description: "A 3D game set in Puerto Ordaz, Venezuela. Manage the city budget from above Plaza del Hierro, then get behind the wheel for a night shift that takes you through Unare to Hospital Uyapar.",
+        image: "/assets/images/wayana.png",
+        technologies: ["JavaScript", "Three.js"],
+        github: "https://github.com/InojosaCS/Wayana",
+        demo: "https://inojosacs.github.io/puerto-ordaz-play/",
+        demoLabel: "Play Wayana",
+    },
+    {
         title: "Wordle",
         description:
             "A word puzzle you can play as many times as you like. Start another round without waiting for tomorrow.",

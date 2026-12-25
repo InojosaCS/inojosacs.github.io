@@ -7,6 +7,7 @@ export type Project = {
     technologies: string[]
     github?: string
     demo?: string
+    demoLabel?: string
 }
 
 export function ProjectCard({ project, isEven }: { project: Project; isEven: boolean }) {
@@ -37,7 +38,7 @@ export function ProjectCard({ project, isEven }: { project: Project; isEven: boo
                             </li>
                         ))}
                     </ul>
-                    <div className={`flex gap-4 [&:not(:empty)]:mt-6 ${isEven ? "" : "md:justify-end"}`}>
+                    <div className={`flex items-center gap-4 [&:not(:empty)]:mt-6 ${isEven ? "" : "md:justify-end"}`}>
                         {project.github && <a aria-label={project.title + " Source code"}
                             href={project.github}
                             target="_blank"
@@ -46,12 +47,13 @@ export function ProjectCard({ project, isEven }: { project: Project; isEven: boo
                         >
                             <Github size={20} />
                         </a>}
-                        {project.demo && <a aria-label={project.title + " Live demo"}
+                        {project.demo && <a aria-label={project.demoLabel ?? (project.title + " Live demo")}
                             href={project.demo}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="text-[#ededed] hover:text-[#52a8ff]"
+                            className="inline-flex items-center gap-2 text-[#ededed] hover:text-[#52a8ff]"
                         >
+                            {project.demoLabel && <span className="text-[#52a8ff] underline underline-offset-4">{project.demoLabel}</span>}
                             <ExternalLink size={20} />
                         </a>}
                     </div>
